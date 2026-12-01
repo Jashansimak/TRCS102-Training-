@@ -857,11 +857,15 @@ The proposed system consists of the following components:
 - Dashboard and Reporting Module
 
 Project Architecture Diagram
-<img width="300" height="300" alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/66264578-fb1f-4d52-9b2d-af4c7286afe7" />
+
+
+<img width="400" height="300" alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/66264578-fb1f-4d52-9b2d-af4c7286afe7" />
 
 
 
 Project Dashbord
+
+
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/43d6603f-7400-4c82-bb3d-e04c0a45d584" />
 
 
