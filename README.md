@@ -856,12 +856,6 @@ The proposed system consists of the following components:
 - Result Processing Module
 - Dashboard and Reporting Module
 
-Project Architecture Diagram
-
-
-<img width="400" height="300" alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/66264578-fb1f-4d52-9b2d-af4c7286afe7" />
-
-
 
 Project Dashbord
 
