@@ -845,31 +845,10 @@ The proposed system consists of the following components:
 
 Project Architecture Diagram
 
-flowchart TD
-    A["User"] --> B["Dashboard / GUI"]
-    B --> C["URL Validation"]
-    C --> D["HTTP Request Handler"]
-    D --> E["Web Page Analysis"]
-    E --> F["Security Assessment"]
-    F --> G["Result Processing"]
-    G --> H["Dashboard Results"]
-    G --> I["PDF Report"]
 
 Project Workflow Diagram
 
-flowchart TD
-    A["Start Application"] --> B["Enter Authorized URL"]
-    B --> C["Validate URL"]
-    C --> D{"URL Valid?"}
-    D -->|No| E["Display Error"]
-    E --> B
-    D -->|Yes| F["Send HTTP Request"]
-    F --> G["Analyze Response"]
-    G --> H["Perform Security Checks"]
-    H --> I["Process Findings"]
-    I --> J["Display Results"]
-    J --> K["Generate Report"]
-    K --> L["End"]
+
 
 5.8 Expected Output
 
