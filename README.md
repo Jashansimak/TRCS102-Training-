@@ -129,7 +129,8 @@ OSI Model:
 5. Session Layer.
 6. Presentation Layer.
 7. Application Layer.
-   <img width="150" height="500" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/9e1c5fdf-c2ec-4980-9a96-87f63dee9166" />
+
+    <img width="150" height="500" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/9e1c5fdf-c2ec-4980-9a96-87f63dee9166" />
 
 Learning:
 
@@ -301,6 +302,9 @@ Topics Covered:
 - Introduction to network devices.
 - Adding PCs, switches, routers, and servers.
 - Understanding device connections.
+
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/d755b6fa-091e-4541-95fd-9e4fded65a23" />
+
 
 Practical Learning: Explored the Packet Tracer workspace and practiced adding network devices and establishing basic connections.
 
@@ -474,6 +478,10 @@ Topics Covered:
 - Package management concepts.
 - System information.
 
+<img width="200" height="500" alt="image" src="https://github.com/user-attachments/assets/202bbeaa-4119-4469-ad9b-2fe25a1b2462" />
+
+
+
 Practical Learning: Practiced Linux terminal operations and explored different command categories.
 
 Outcome: Improved command-line knowledge and developed familiarity with the Kali Linux environment.
@@ -575,6 +583,10 @@ Topics Covered:
 - Protocol analysis.
 - Basic packet filtering concepts.
 - Importance of network monitoring.
+
+  <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/15f5bf47-1bc9-4dfe-ae0d-6a14c1d9dc40" />
+  
+
 
 Practical Learning: Used Wireshark to observe network traffic and study packet details in an authorized lab environment.
 
@@ -845,9 +857,13 @@ The proposed system consists of the following components:
 - Dashboard and Reporting Module
 
 Project Architecture Diagram
+<img width="146" height="500" alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/66264578-fb1f-4d52-9b2d-af4c7286afe7" />
 
 
-Project Workflow Diagram
+
+Project Dashbord
+<img width="111" height="500" alt="image" src="https://github.com/user-attachments/assets/43d6603f-7400-4c82-bb3d-e04c0a45d584" />
+
 
 
 
