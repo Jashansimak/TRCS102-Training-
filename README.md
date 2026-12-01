@@ -129,7 +129,7 @@ OSI Model:
 5. Session Layer.
 6. Presentation Layer.
 7. Application Layer.
-   <img width="222" height="1000" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/9e1c5fdf-c2ec-4980-9a96-87f63dee9166" />
+   <img width="150" height="500" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/9e1c5fdf-c2ec-4980-9a96-87f63dee9166" />
 
 Learning:
 
