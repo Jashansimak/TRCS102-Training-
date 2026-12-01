@@ -478,7 +478,7 @@ Topics Covered:
 - Package management concepts.
 - System information.
 
-<img width="200" height="500" alt="image" src="https://github.com/user-attachments/assets/202bbeaa-4119-4469-ad9b-2fe25a1b2462" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/202bbeaa-4119-4469-ad9b-2fe25a1b2462" />
 
 
 
@@ -584,7 +584,7 @@ Topics Covered:
 - Basic packet filtering concepts.
 - Importance of network monitoring.
 
-  <img width="300" height="500" alt="image" src="https://github.com/user-attachments/assets/15f5bf47-1bc9-4dfe-ae0d-6a14c1d9dc40" />
+  <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/15f5bf47-1bc9-4dfe-ae0d-6a14c1d9dc40" />
   
 
 
@@ -857,12 +857,12 @@ The proposed system consists of the following components:
 - Dashboard and Reporting Module
 
 Project Architecture Diagram
-<img width="146" height="500" alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/66264578-fb1f-4d52-9b2d-af4c7286afe7" />
+<img width="300" height="300" alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/66264578-fb1f-4d52-9b2d-af4c7286afe7" />
 
 
 
 Project Dashbord
-<img width="111" height="500" alt="image" src="https://github.com/user-attachments/assets/43d6603f-7400-4c82-bb3d-e04c0a45d584" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/43d6603f-7400-4c82-bb3d-e04c0a45d584" />
 
 
 
